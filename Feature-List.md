@@ -33,8 +33,8 @@
 ## Bonus: Collections
 - Displayed on the profile page.
 - Add a button on product details that allows users to add the product to a collection.
-- Bonus\^2: user-defined privacy settings.
-- Bonus\^2: Default collection with liked products( implemented without collections database).
+- Bonus: user-defined privacy settings.
+- Bonus: Default collection with liked products( implemented without collections database).
 ## Bonus: Upvotes and Tags
 - Includes upvoted counts for product and comments.
 - Cannot be upvoted more than once.
