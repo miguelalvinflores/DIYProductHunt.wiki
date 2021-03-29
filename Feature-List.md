@@ -13,15 +13,20 @@
 
 ### 3.2 Product Details Page
 - Includes photo, comments, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location
+- Share on other platforms. (SM icons)
+- Can edit product if you are the owner
 - Bonus: add to collection button
+- Bonus: Topics
 ## 4. Profile Page
-- Includes Profile Picture, Bio, Contact Info, and edit
-- List of Launched Products, list of collections, list of upvoted products
+- Includes Profile Picture, Bio, Contact Info, and edit privileges if looking at own page
+- List of Launched Products. 
+- Bonus: list of collections, list of upvoted products, list of followed topics
 ## Product Discussion
-### 
+- 
 ## Search (Users or Products)
 ### 
 ## Bonus: Collections
 ### 
 ## Bonus: Upvotes and Tags
 ### 
+## Bonus: Topics (Interest)
