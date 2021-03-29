@@ -10,7 +10,7 @@
 - List of Products displayed on the splash page.
 - Includes photo, product description summary, creator name, (Bonus: upvote rating), and location.
 - When clicked, takes us to a details page for that product.
-
+- Listed by creation date.
 ### 3.2 Product Details Page
 - Includes photo, discussion, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location.
 - Can edit the product if you are the owner.
@@ -29,7 +29,8 @@
 - Bonus: Show comment was edited.
 - Bonus: Comment upvote rating.
 ## 6. Search (Users or Products)
-- Find all user and products by matching the search term
+- Find all users and products by matching the search term.
+- One Search bar with a results page that shows separated lists of products, descriptions, and users that matched the search term in that order.
 ## Bonus: Collections
 - Displayed on the profile page.
 - Add a button on product details that allows users to add the product to a collection.
@@ -41,4 +42,3 @@
 ## Bonus: Categories (Interest)
 - Categories created by webmasters/developers, containing products.
 - Users can assign categories to their products.
-
