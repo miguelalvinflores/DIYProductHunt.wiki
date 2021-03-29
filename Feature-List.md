@@ -2,12 +2,19 @@
 - Users can sign up, log in, and log out.
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (like upvote and take part in product discussion posts).
-- Logged in users are directed to their profile page which displays their liked Products (and Collections).
+- Logged in users are directed to their profile page which displays their liked Products (Bonus: and Collections).
 - Logged out users are directed to a page displaying several recent product launches.
 - Users can opt into being a product creator
 ## 2. Hosting on Heroku
-## Products
-###  
+## 3. Products 
+### 3.1 Product List
+- List of Products displayed on the splash page
+- Includes photo, product description summary, creator name, (Bonus: upvote rating), and location
+- When clicked, takes us to a details page for that product.
+
+### 3.2 Product Details Page
+- Includes photo, comments, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location
+- Bonus: add to collection button
 ## Profile Page
 ### 
 ## Product Discussion
