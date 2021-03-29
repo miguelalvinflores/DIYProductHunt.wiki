@@ -14,7 +14,7 @@
 ### 3.2 Product Details Page
 - Includes photo, comments, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location
 - Bonus: add to collection button
-## Profile Page
+## 4. Profile Page
 - Includes Profile Picture, Bio, Contact Info, and edit
 - List of Launched Products, list of collections, list of upvoted products
 ## Product Discussion
