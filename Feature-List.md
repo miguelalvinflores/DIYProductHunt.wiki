@@ -13,7 +13,7 @@
 
 ### 3.2 Product Details Page
 - Includes photo, discussion, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location.
-- Share on other platforms AND MYSPACE. (SM icons).
+- Share on other platforms AND MYSPACE. (Social Media icons).
 - Can edit the product if you are the owner.
 - Bonus: add to collection button.
 - Bonus: Topics.
@@ -41,3 +41,4 @@
 ## Bonus: Topics (Interest)
 - Topics created by webmasters/developers, containing products.
 - Users can assign topics to their products.
+
