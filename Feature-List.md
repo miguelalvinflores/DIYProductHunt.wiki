@@ -13,10 +13,10 @@
 
 ### 3.2 Product Details Page
 - Includes photo, discussion, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location.
-- Share on other platforms AND MYSPACE. (Social Media icons).
 - Can edit the product if you are the owner.
 - Bonus: add to collection button.
 - Bonus: Categories.
+- Bonus: Share on other platforms AND MYSPACE. (Social Media icons).
 ## 4. Profile Page
 - Includes Profile Picture, Bio, Contact Info, and edit privileges if looking at own page.
 - List of Launched Products. 
