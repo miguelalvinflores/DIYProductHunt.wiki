@@ -16,11 +16,11 @@
 - Share on other platforms AND MYSPACE. (Social Media icons).
 - Can edit the product if you are the owner.
 - Bonus: add to collection button.
-- Bonus: Topics.
+- Bonus: Categories.
 ## 4. Profile Page
 - Includes Profile Picture, Bio, Contact Info, and edit privileges if looking at own page.
 - List of Launched Products. 
-- Bonus: list of collections, list of upvoted products, list of followed topics.
+- Bonus: list of collections, list of upvoted products, list of followed Categories.
 ## 5. Product Discussion
 - Includes commenter picture, link to commenter page, and comment content.
 - Only accessible through the product page.
@@ -38,7 +38,7 @@
 ## Bonus: Upvotes and Tags
 - Includes upvoted counts for product and comments.
 - Cannot be upvoted more than once.
-## Bonus: Topics (Interest)
-- Topics created by webmasters/developers, containing products.
-- Users can assign topics to their products.
+## Bonus: Categories (Interest)
+- Categories created by webmasters/developers, containing products.
+- Users can assign categories to their products.
 
