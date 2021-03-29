@@ -4,7 +4,6 @@
 - Users can't use certain features without logging in (like upvote and take part in product discussion posts).
 - Logged in users are directed to their profile page which displays their liked Products (Bonus: and Collections).
 - Logged out users are directed to a page displaying several recent product launches.
-- Users can opt into being a product creator
 ## 2. Hosting on Heroku
 ## 3. Products 
 ### 3.1 Product List
@@ -16,7 +15,8 @@
 - Includes photo, comments, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location
 - Bonus: add to collection button
 ## Profile Page
-### 
+- Includes Profile Picture, Bio, Contact Info, and edit
+- List of Launched Products, list of collections, list of upvoted products
 ## Product Discussion
 ### 
 ## Search (Users or Products)
