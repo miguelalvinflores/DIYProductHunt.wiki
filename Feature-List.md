@@ -7,26 +7,37 @@
 ## 2. Hosting on Heroku
 ## 3. Products 
 ### 3.1 Product List
-- List of Products displayed on the splash page
-- Includes photo, product description summary, creator name, (Bonus: upvote rating), and location
+- List of Products displayed on the splash page.
+- Includes photo, product description summary, creator name, (Bonus: upvote rating), and location.
 - When clicked, takes us to a details page for that product.
 
 ### 3.2 Product Details Page
-- Includes photo, comments, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location
-- Share on other platforms. (SM icons)
-- Can edit product if you are the owner
-- Bonus: add to collection button
-- Bonus: Topics
+- Includes photo, discussion, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location.
+- Share on other platforms AND MYSPACE. (SM icons).
+- Can edit the product if you are the owner.
+- Bonus: add to collection button.
+- Bonus: Topics.
 ## 4. Profile Page
-- Includes Profile Picture, Bio, Contact Info, and edit privileges if looking at own page
+- Includes Profile Picture, Bio, Contact Info, and edit privileges if looking at own page.
 - List of Launched Products. 
-- Bonus: list of collections, list of upvoted products, list of followed topics
-## Product Discussion
-- 
-## Search (Users or Products)
-### 
+- Bonus: list of collections, list of upvoted products, list of followed topics.
+## 5. Product Discussion
+- Includes commenter picture, link to commenter page, and comment content.
+- Only accessible through the product page.
+- Cascading comments.
+- Delete/Edit comment if the owner.
+- Bonus: Show comment was edited.
+- Bonus: Comment upvote rating.
+## 6. Search (Users or Products)
+- Find all user and products by matching the search term
 ## Bonus: Collections
-### 
+- Displayed on the profile page.
+- Add a button on product details that allows users to add the product to a collection.
+- Bonus^2: user-defined privacy settings.
+- Bonus^2: Default collection with liked products( implemented without collections database).
 ## Bonus: Upvotes and Tags
-### 
+- Includes upvoted counts for product and comments.
+- Cannot be upvoted more than once.
 ## Bonus: Topics (Interest)
+- Topics created by webmasters/developers, containing products.
+- Users can assign topics to their products.
