@@ -1,5 +1,12 @@
 # User Stories
 ## Users
+### Landing Page 
+- As an unregistered and unauthorized user, I want to be able to log in, sign up, or become a guest user.
+  * When I'm on the ```/``` page:
+    + I would like to understand what the site is used for
+      + ... via descriptive text
+    + I would like to be able to access buttons for each redirection.
+      + ... so that I can access the utility of the site
 ### Sign up
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the ```/signup``` page:
@@ -18,10 +25,10 @@
   * When I enter invalid data on the log-up form:
     + I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       + ... so that I can try again without needing to refill the forms I entered valid data into.
-### Demo User
+### Guest User
 - As an unregistered and unauthorized user, I would like an easy-to-find and clear button on both the ```/signup``` and ```/login``` pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the ```/signup``` or ```/login``` pages:
-    + I can click on a Demo User button to log me in and allow me access as a normal user.
+    + I can click on a Guest User button to log me in and allow me access as a normal user.
       + so that I can test the site's features and functionality without needing to stop and enter credentials.
 ### Log Out
 - As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
@@ -39,4 +46,11 @@
 - As a logged-in or logged-out user, I want to be able to view a selection of the most recent product launches.
   * When I'm on the /products page:
     + I can view the ten most recently posted product launches.
-      + ... so that I can read and interact with the thoughts and memes of my friends.
+      + ... so that I can read and interact with the thoughts of my friends.
+- As a logged-in or logged-out user, I want to be able to view a specific Product and its associated Product Comments and Likes.
+  * When I'm on the ```/products/:id``` page:
+    + I can view the content of the Product, as well as the associated Product Comment and Likes.
+      + So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts about the Product.
+### Updating Products
+- As a logged-in user, I want to be able to edit my Product launches by clicking an Edit button associated with the product launch anywhere that product appears.
+  *When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages
