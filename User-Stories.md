@@ -53,4 +53,4 @@
       + So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts about the Product.
 ### Updating Products
 - As a logged-in user, I want to be able to edit my Product launches by clicking an Edit button associated with the product launch anywhere that product appears.
-  *When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages
+  * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages
