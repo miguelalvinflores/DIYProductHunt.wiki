@@ -44,7 +44,7 @@
       + ... so that I can share my thoughts and memes with my friends.
 ### Viewing Products
 - As a logged-in or logged-out user, I want to be able to view a selection of the most recent Product Launches.
-  * When I'm on the /products page:
+  * When I'm on the ```/products``` page:
     + I can view the ten most recently posted Product Launches.
       + ... so that I can read and interact with the thoughts of my friends.
 - As a logged-in or logged-out user, I want to be able to view a specific Product and its associated Product Comments and Likes.
@@ -61,3 +61,25 @@
   * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
     + I can click "Delete" to permanently delete a Product Launch I have posted.
       + ... so that when I launch a product by mistake, I can easily remove it.
+
+## Comments
+### Create Comments
+- As a logged-in user, I want to be able to post new comments.
+  * When I'm on the ```/products/:id`` page:
+    + I can write and submit a new product comment.
+      + ... so that I can share my thoughts with the product creator and fellow users.
+### Viewing Comments
+- As a logged-in or logged-out user, I want to be able to view a selection of the most recent comments.
+  * When I'm on the ```/products/:id`` page:
+    + I can view all the associated product's comments.
+      + ... so that I can read and interact with the thoughts/reviews of fellow users.
+### Updating Comments
+- As a logged-in user, I want to be able to edit my Comments by clicking an Edit button associated with the Comment anywhere that comment appears.
+  * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
+    + I can click "Edit" to make permanent changes to the Product Launches I have posted.
+      + ... so that I can fix any errors I make in my comments.
+### Deleting Products
+- As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with the product anywhere that product appears.
+  * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
+    + I can click "Delete" to permanently delete a comment I have posted.
+      + ... so that when I realize I shouldn't have publicly said something, I can easily remove it.
