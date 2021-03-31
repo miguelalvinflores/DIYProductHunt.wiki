@@ -78,7 +78,7 @@
   * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
     + I can click "Edit" to make permanent changes to the Product Launches I have posted.
       + ... so that I can fix any errors I make in my comments.
-### Deleting Products
+### Deleting Comments
 - As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with the product anywhere that product appears.
   * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
     + I can click "Delete" to permanently delete a comment I have posted.
