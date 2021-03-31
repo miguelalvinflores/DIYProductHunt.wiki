@@ -29,4 +29,14 @@
     + I can log out of my account and be redirected to a page displaying recent DIY Products.    
       + ... so that I can easily log out to keep my information secure.
       + Bonus: ... and receive a message that confirms I have been logged out.
- ## DIY Products
+## DIY Products
+### Launch DIY Product Listings
+- As a logged-in user, I want to be able to post new product launches.
+  * When I'm on the ```/new-product`` page:
+    + I can write and submit a new product post.
+      + ... so that I can share my thoughts and memes with my friends.
+### Viewing Products
+- As a logged-in or logged-out user, I want to be able to view a selection of the most recent product launches.
+  * When I'm on the /products page:
+    + I can view the ten most recently posted product launches.
+      + ... so that I can read and interact with the thoughts and memes of my friends.
