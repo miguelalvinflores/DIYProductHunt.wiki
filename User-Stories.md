@@ -39,7 +39,7 @@
 ## DIY Products
 ### Launch DIY Product Listings
 - As a logged-in user, I want to be able to post new Product Launches.
-  * When I'm on the ```/new-product`` page:
+  * When I'm on the ```/new-product``` page:
     + I can write and submit a new product post.
       + ... so that I can share my thoughts and memes with my friends.
 ### Viewing Products
@@ -65,12 +65,12 @@
 ## Comments
 ### Create Comments
 - As a logged-in user, I want to be able to post new comments.
-  * When I'm on the ```/products/:id`` page:
+  * When I'm on the ```/products/:id``` page:
     + I can write and submit a new product comment.
       + ... so that I can share my thoughts with the product creator and fellow users.
 ### Viewing Comments
 - As a logged-in or logged-out user, I want to be able to view a selection of the most recent comments.
-  * When I'm on the ```/products/:id`` page:
+  * When I'm on the ```/products/:id``` page:
     + I can view all the associated product's comments.
       + ... so that I can read and interact with the thoughts/reviews of fellow users.
 ### Updating Comments
