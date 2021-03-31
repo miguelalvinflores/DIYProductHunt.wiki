@@ -29,4 +29,4 @@
     + I can log out of my account and be redirected to a page displaying recent DIY Products.    
       + ... so that I can easily log out to keep my information secure.
       + Bonus: ... and receive a message that confirms I have been logged out.
- 
+ ## DIY Products
