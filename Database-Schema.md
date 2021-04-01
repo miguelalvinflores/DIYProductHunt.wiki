@@ -1,6 +1,6 @@
 [DIY Product Hunt Schema](https://dbdiagram.io/d/60625807ecb54e10c33dd7dd)
 # Database Schema
-<img src="https://files.slack.com/files-pri/T03GU501J-F01T1AV1F9B/schema.png"
+<img src="https://slack-imgs.com/?c=1&o1=ro&url=https%3A%2F%2Fi.imgur.com%2Frp8n42Kh.jpg"
      alt="Markdown Monster icon"
      style="float: left; margin-right: 10px;" />
 ## ```users```
