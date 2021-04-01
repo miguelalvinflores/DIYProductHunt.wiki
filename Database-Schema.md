@@ -22,10 +22,61 @@
 | summary     | string      | not null, |
 |full_desciption| text      | not null |
 |user_id      | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
 
 + ```user_id``` references ```users``` table
+
 ## ```comments```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 |id           | integer     | not null, primary key|
-| user_id
+| content     | text        | not null |
+|user_id      | integer     | not null, foreign key |
+|product_id   | integer     | not null, foreign key |
+| was_edited  | boolean     | not null |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
++ ```user_id``` references ```users``` table
++ ```product_id references ```products``` table
+
+## ```upvote```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+|number_of_votes| integer   | not null |
+|user_id      | integer     | not null, foreign key |
+|product_id   | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
++ ```user_id``` references ```users``` table
++ ```product_id references ```products``` table
+
+## ```categories```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+|category_name| string      | not null, unique |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
+
+## ```category_product_joins```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+|category_id  | integer     | not null, foreign key |
+|product_id   | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
++ ```category_id``` references ```categories``` table
++ ```product_id references ```products``` table
+## ```subscriptions```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+|user_id      | integer     | not null, foreign key |
+|category_id  | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
++ ```user_id``` references ```users``` table
++ ```category_id``` references ```categories``` table
