@@ -69,7 +69,7 @@
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
 + ```category_id``` references ```categories``` table
-+ ```product_id references ```products``` table
++ ```product_id``` references ```products``` table
 ## ```subscriptions```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
