@@ -1,5 +1,8 @@
 [DIY Product Hunt Schema](https://dbdiagram.io/d/60625807ecb54e10c33dd7dd)
 # Database Schema
+<img src="https://slack-imgs.com/?c=1&o1=ro&url=https%3A%2F%2Fcdn.holistics.io%2Fimages%2Fdbdiagram-twitter.png"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 10px;" />
 ## ```users```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
