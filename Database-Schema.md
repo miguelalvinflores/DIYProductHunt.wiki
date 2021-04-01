@@ -53,7 +53,7 @@
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
 + ```user_id``` references ```users``` table
-+ ```product_id references ```products``` table
++ ```product_id``` references ```products``` table
 
 ## ```categories```
 | Column Name |  Data Type  |   Details   |
