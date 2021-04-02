@@ -9,9 +9,7 @@ This web app uses the following API routes to dynamically update the page to cre
 - A logged-in user can upvote a comment or product with visible confirmation without causing a refresh/redirect.
 
   + ```POST /api/products/:id/upvote```
-  + ```POST /api/comments/:id/upvote```
   + ```DELETE /api/products/:id/upvote```
-  + ```DELETE /api/comments/:id/likes```
 ## Products
 - A logged-in user can update or delete a product with visible confirmation without causing a refresh/redirect.
 
