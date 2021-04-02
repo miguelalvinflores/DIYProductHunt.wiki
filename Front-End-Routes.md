@@ -23,7 +23,7 @@ This page displays the ten most recent launched Products and their upvotes, as w
 This page displays a form with which a logged-in user can craft a new Product, as well as a navigation bar with login/signup or logout buttons and a search bar.
 + ```GET /products```
 + ```POST /products```
-## ```/products/:id```
+## ```PUT /products/:id```
 ### Product info page
 This page displays an individual Product with associated comments and upvotes, as well as a navigation bar with login/signup or logout buttons and a search bar. If the logged-in user owns the Product, this page also displays an update and delete button. Logged in users can upvote the product and comments on this page, and can post comments. The logged-in owners of those comments can update or delete them.
 + ```GET /products/:id```
@@ -31,6 +31,7 @@ This page displays an individual Product with associated comments and upvotes, a
 + ```DELETE /products/:id/upvote```
 + ```POST /products/:id/comments```
 + ```DELETE /products/:id/comments```
++ ```PUT /products/:id/comments```
 
 ## ```/about-us```
 ### About
