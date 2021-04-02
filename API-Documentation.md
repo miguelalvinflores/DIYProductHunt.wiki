@@ -10,7 +10,7 @@ This web app uses the following API routes to dynamically update the page to cre
   + ```POST /api/comments/:id/upvote```
   + ```DELETE /api/products/:id/upvote```
   + ```DELETE /api/fauxcomments/:id/likes```
-## Bonus: Products
+## Products
 - A logged-in user can update or delete a product with visible confirmation without causing a refresh/redirect.
 
   + ```PUT /api/products/:id```
