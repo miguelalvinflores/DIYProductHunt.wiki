@@ -32,3 +32,8 @@ This page displays an individual Product with associated comments and upvotes, a
 + ```POST /products/:id/comments```
 + ```DELETE /products/:id/comments```
 
+## ```/about-us```
+### About
+This page displays a small description of the team and a link to their respective professional contact pages.
++ ```GET /about-us```
++ ```GET /external-contact-link-here
