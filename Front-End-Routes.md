@@ -30,9 +30,6 @@ This page displays an individual Product with associated comments and upvotes, a
 + ```GET /products/:id```
 + ```POST /products/:id/upvote```
 + ```DELETE /products/:id/upvote```
-+ ```POST /products/:id/comments```
-+ ```DELETE /products/:id/comments```
-+ ```PUT /products/:id/comments```
 
 ## ```/about-us```
 ### About
