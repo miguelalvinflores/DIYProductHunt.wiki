@@ -1,7 +1,9 @@
 # API Routes
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 ## Comments
-- A logged-in user may post, edit, and delete one of their own comments, removing it from the list of visible comments without causing a refresh/redirect.
+- A logged-in user may post, edit, and delete one of their own comments, removing it from the list of visible comments without causing a refresh/redirect. 
+  + ```POST /api/comments/:id```
+  + ```PUT /api/comments/:id```
   + ```DELETE /api/comments/:id```
 ## Upvotes
 - A logged-in user can upvote a comment or product with visible confirmation without causing a refresh/redirect.
@@ -9,7 +11,7 @@ This web app uses the following API routes to dynamically update the page to cre
   + ```POST /api/products/:id/upvote```
   + ```POST /api/comments/:id/upvote```
   + ```DELETE /api/products/:id/upvote```
-  + ```DELETE /api/fauxcomments/:id/likes```
+  + ```DELETE /api/comments/:id/likes```
 ## Products
 - A logged-in user can update or delete a product with visible confirmation without causing a refresh/redirect.
 
