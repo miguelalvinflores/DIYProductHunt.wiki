@@ -18,6 +18,12 @@ This page displays the ten most recent launched Products and their upvotes, as w
 + ```POST /products/:id/upvotes```
 + ```DELETE /products/:id/upvotes```
 
+## ```/users/:id```
+### Profile Page
+This page displays the user's identifying information that was collected during account creation
++ ```GET /users/:id```
+
+
 ## ```/products```
 ### Product Creation Form
 This page displays a form with which a logged-in user can craft a new Product, as well as a navigation bar with login/signup or logout buttons and a search bar.
