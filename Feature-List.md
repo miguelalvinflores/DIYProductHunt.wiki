@@ -7,7 +7,7 @@
 ## 2. Hosting on Heroku
 ## 3. Products 
 ### 3.1 Product List
-- List of Products displayed on the splash page.
+- List of Products displayed on ```/products```.
 - Includes photo, product description summary, creator name, (Bonus: upvote rating), and location.
 - When clicked, takes us to a details page for that product.
 - Listed by creation date.
