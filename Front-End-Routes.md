@@ -27,8 +27,8 @@ This page displays the user's identifying information that was collected during 
 ## ```/products```
 ### Product Creation Form
 This page displays a form with which a logged-in user can craft a new Product, as well as a navigation bar with login/signup or logout buttons and a search bar.
-+ ```GET /products```
-+ ```POST /products```
++ ```GET /new-products```
++ ```POST /new-products```
 
 ## ```/products/:id```
 ### Product info page
