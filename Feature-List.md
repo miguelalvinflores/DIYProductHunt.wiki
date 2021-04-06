@@ -12,7 +12,7 @@
 - When clicked, takes us to a details page for that product.
 - Listed by creation date.
 ### 3.2 Product Details Page
-- Includes photo, discussion, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator, and location.
+- Includes photo, discussion, product description summary, full product description, creator name, (Bonus: upvote rating), contact creator.
 - Can edit the product if you are the owner.
 - Bonus: add to collection button.
 - Bonus: Categories.
