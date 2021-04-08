@@ -20,8 +20,9 @@ This page displays the ten most recent launched Products and their upvotes, as w
 
 ## ```/users/:id```
 ### Profile Page
-This page displays the user's identifying information that was collected during account creation
+This page displays the user's identifying information that was collected during account creation, and allows logged in users to delete their profile
 + ```GET /users/:id```
++ ```DELETE /users/:id```
 
 
 ## ```/products```
