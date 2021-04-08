@@ -37,7 +37,7 @@
 - Bonus: user-defined privacy settings.
 - Bonus: Default collection with liked products( implemented without collections database).
 ## Bonus: Upvotes and Tags
-- Includes upvoted counts for product and comments.
+- Includes upvoted counts for products.
 - Cannot be upvoted more than once.
 ## Bonus: Categories (Interest)
 - Categories created by webmasters/developers, containing products.
